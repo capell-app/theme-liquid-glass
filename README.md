@@ -12,7 +12,7 @@ On a device set to dark, the header and the panels in the eight blocks turn dark
 
 - **Price and availability:** Not yet listed on the Capell Marketplace; price and availability are published with the listing.
 - **Licence:** Published under MIT in `composer.json`.
-- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.72`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0`, `capell-app/layout-builder ^1.0`.
+- **Requires:** `PHP ^8.4`, `capell-app/core ^1.0.87`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0`, `capell-app/layout-builder ^1.0`.
 - **Install:** `composer require capell-app/theme-liquid-glass`.
 
 ## Quick Start
@@ -31,7 +31,7 @@ Typed widget keys and a layout-native provider connect bespoke presentation to t
 
 ## Limits And Pitfalls
 
-- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.72`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0`, `capell-app/layout-builder ^1.0`.
+- Install the required Capell packages at the versions in `composer.json`: `capell-app/core ^1.0.87`, `capell-app/theme-foundation ^1.0`, `capell-app/frontend ^1.0`, `capell-app/layout-builder ^1.0`.
 - Keep public Blade and cached HTML free of authoring markers, model IDs, permissions, signed editor URLs, and lazy database queries.
 - Custom write integrations must preserve invalidation for `theme-liquid-glass` cache tags.
 

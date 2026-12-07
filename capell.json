@@ -41,6 +41,7 @@
     "contributes": [
         {
             "type": "admin-page",
+            "label": "Manage theme sites",
             "class": "Capell\\ThemeLiquidGlass\\Manifest\\ThemeManagementPageContribution",
             "pageClass": "Capell\\Marketplace\\Filament\\Pages\\ThemeExtensionPage",
             "pageParameters": {
@@ -49,6 +50,9 @@
             "labelKey": "capell-marketplace::marketplace.theme_extension.management_entry_label"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
